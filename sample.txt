@@ -1,0 +1,11 @@
+Python is a powerful, beginner-friendly programming language.
+Many developers love Python because Python's syntax is clean, readable, and fun!
+When you learn Python, practice makes progress: write small code, test your code, and improve your code.
+
+In this internship project, we build two tools in one simple command-line app:
+1. A Number Guessing Game that uses Python's random module, loops, and conditions.
+2. A Word Counter that reads text files, counts words, and finds frequent words.
+
+Coding every day builds confidence. Don't worry about mistakes — mistakes help you learn faster!
+Remember: "Clean code is easy to read, easy to debug, and easy to share."
+Python makes learning programming enjoyable, practical, and rewarding.
